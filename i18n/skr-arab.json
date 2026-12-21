@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"userexport-desc": "ورتݨ آلا ڈیٹا CSV فائل وچ برآمد کرݨ دی اجازت ݙیندے",
+	"userexport": "ورتݨ آلا ڈیٹا برآمد کرو",
+	"userexport-submit": "برآمد کرو",
+	"userexport-badtoken": "غلط ترمیم ٹوکن",
+	"userexport-description": "اے ورقہ ایں وکی تے رجسٹرڈ سارے ورتݨ آلیاں دا ڈیٹا (ورتݨ آلا ناں تے ورتݨ آلا ای میل) CSV فائل وچ برآمد کرݨ دی اجازت ݙیندے۔",
+	"right-userexport": "ورتن آلا ڈیٹا وݙی ڳنتری وچ برآمد کرو",
+	"action-userexport": "ایں وکی توں ورتن آلا ڈیٹا برآمد کرو"
+}
